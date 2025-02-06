@@ -1,6 +1,2 @@
-# road map
-
-## ml learning 
-
-### mathematics
+# nothing
 
